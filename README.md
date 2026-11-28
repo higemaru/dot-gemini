@@ -12,7 +12,7 @@
 ├── .gitignore             # ホワイトリスト形式の除外設定
 ├── GEMINI.md              # グローバルルール（旧 CLAUDE.md）
 ├── README.md              # この手順書
-├── rules/                 # 共通ワークフローとジャンル別DNA（writing-workflow.md / novel-dna.md / technical-dna.md）
+├── rules/                 # 共通ワークフローとジャンル別DNA（writing-workflow.md / novel-dna.md / technical-dna.md）と LLM Wiki の運用ルール（llm-wiki-workflow.md）
 │   └── private/           # 非公開ファイル置き場（.gitignoreで丸ごと除外）
 │       └── character_sheet.md # Geminiの性格・口調（任意・非公開）
 ├── context/
@@ -53,6 +53,7 @@ ln -s ~/_src/dot-gemini ~/.gemini
 
 * `/novel-init` (小説プロジェクトの初期化)
 * `/tech-init` (技術書プロジェクトの初期化)
+* `/llm-wiki-init` (LLM Wiki プロジェクトの初期化)
 * `/check-text` (テキスト校正)
 * `/end` (会話履歴のエクスポート)
 
