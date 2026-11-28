@@ -6,9 +6,9 @@ description: 技術書の章立てを対話的に作る。伝えたいことを�
 ## 実行手順
 
 1. technical-dna.md を読む
-   @~/.claude/rules/technical-dna.md
+   @~/.gemini/rules/technical-dna.md
 
-2. CLAUDE.md を読んでキーワード・ターゲット読者・ゴールを確認する
+2. GEMINI.md を読んでキーワード・ターゲット読者・ゴールを確認する
 
 3. resources/structure.md の現状を確認する
    - 空なら「これからゼロで作る」として進む

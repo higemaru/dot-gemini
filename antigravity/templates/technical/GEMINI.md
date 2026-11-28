@@ -1,7 +1,10 @@
 # {{書籍タイトル}} — プロジェクト設定
 
 ## ジャンル宣言
-技術書。@~/.claude/rules/writing-workflow.md と @~/.claude/rules/technical-dna.md を読むこと。
+技術書。@~/.gemini/rules/writing-workflow.md と @~/.gemini/rules/technical-dna.md を読むこと。
+
+## 個人設定
+- `GEMINI.local.md` が存在する場合は、その内容も読むこと。個人メモとして扱い、Gitに含めない。
 
 ## このプロジェクトについて
 - キーワード: {{偏愛・安逸・常楽など}}

@@ -9,7 +9,7 @@ description: 技術書プロジェクトを初期化する。テンプレート�
    - 「書籍タイトルを教えてください」
    - 「この本のキーワードを一言で教えてください（例: 偏愛・安逸・常楽）」
 
-2. 以下のコマンドでテンプレートをコピーする（CLAUDE.local.md も一緒に入る）
+2. 以下のコマンドでテンプレートをコピーする（GEMINI.local.md も一緒に入る）
 ```bash
 cp -r ~/.gemini/antigravity/templates/technical/. .
 ```
@@ -18,7 +18,7 @@ cp -r ~/.gemini/antigravity/templates/technical/. .
 3. .gitignore を作成する
 ```bash
 cat > .gitignore << 'EOF'
-CLAUDE.local.md
+GEMINI.local.md
 EOF
 ```
 
@@ -39,6 +39,6 @@ mkdir -p chapters references
 6. 完了後、以下を案内する
    - 作成されたファイルの一覧
    - 次のステップ：
-     - CLAUDE.md の「ターゲット読者」「ゴール」を書く
+     - GEMINI.md の「ターゲット読者」「ゴール」を書く
      - /outline で章立てを対話的に作る
      - まえがきから書き始める（動機・自己紹介・キーワード提示の順）

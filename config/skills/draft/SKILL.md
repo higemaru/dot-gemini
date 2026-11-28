@@ -5,9 +5,9 @@ description: 指定されたシーン・節の初稿を生成する。設定と�
 
 ## 実行手順
 
-1. CLAUDE.md を読んでジャンルを確認し、対応する DNA ファイルを読む
-   - 小説: @~/.claude/rules/novel-dna.md
-   - 技術書: @~/.claude/rules/technical-dna.md
+1. GEMINI.md を読んでジャンルを確認し、対応する DNA ファイルを読む
+   - 小説: @~/.gemini/rules/novel-dna.md
+   - 技術書: @~/.gemini/rules/technical-dna.md
 2. 関連ファイルを読む
    - 小説: resources/characters.md と resources/plot.md
    - 技術書: resources/structure.md

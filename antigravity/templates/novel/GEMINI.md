@@ -1,7 +1,10 @@
 # {{作品タイトル}} — プロジェクト設定
 
 ## ジャンル宣言
-小説。@~/.claude/rules/writing-workflow.md と @~/.claude/rules/novel-dna.md を読むこと。
+小説。@~/.gemini/rules/writing-workflow.md と @~/.gemini/rules/novel-dna.md を読むこと。
+
+## 個人設定
+- `GEMINI.local.md` が存在する場合は、その内容も読むこと。個人メモとして扱い、Gitに含めない。
 
 ## このプロジェクトについて
 （作品の一言説明）

@@ -11,7 +11,7 @@ description: 小説プロジェクトを初期化する。テンプレートを�
        - 余韻（情景・感情の残像で終わる）→ 序破急で構成
        - 解決（問題解決・主人公の変容で終わる）→ Save the Cat 15 beats で構成」
 
-2. テンプレートをコピーする（CLAUDE.local.md も一緒に入る）
+2. テンプレートをコピーする（GEMINI.local.md も一緒に入る）
 ```bash
 cp -r ~/.gemini/antigravity/templates/novel/. .
 ```
@@ -20,7 +20,7 @@ cp -r ~/.gemini/antigravity/templates/novel/. .
 3. .gitignore を作成する
 ```bash
 cat > .gitignore << 'EOF'
-CLAUDE.local.md
+GEMINI.local.md
 EOF
 ```
 
@@ -44,7 +44,7 @@ mkdir -p manuscript materials
    - 作成されたファイルの一覧
    - 選択した構成方針（余韻→序破急 / 解決→Save the Cat）
    - 次のステップ：
-     - CLAUDE.md の「このプロジェクトについて」を書く
+     - GEMINI.md の「このプロジェクトについて」を書く
      - resources/characters.md に登場人物を書く
      - resources/plot.md のテンプレートを埋める
      - 書き始める準備ができたら manuscript/ に原稿ファイルを作る
