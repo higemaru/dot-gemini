@@ -29,6 +29,10 @@ rules/private/**
 # antigravity/brain/はセッションログ・embedded git repoが混ざるため丸ごと非公開
 antigravity/brain/
 antigravity/brain/**
+# antigravity/builtin/はAntigravity本体が起動時に展開する同梱ファイル（生成物）のため非公開
+# （!README.md が深さを問わず効くので、中のREADME.mdだけが拾われてしまう）
+antigravity/builtin/
+antigravity/builtin/**
 !antigravity-cli/settings.sample.json
 !antigravity-cli/statusline.py
 
